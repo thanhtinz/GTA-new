@@ -1,0 +1,12 @@
+# Godot (.import files van giu trong repo, Godot can de tai dung cau hinh import)
+.godot/
+export_presets.cfg
+
+# Ban build
+build/
+*.apk
+*.aab
+
+# He dieu hanh / editor
+.DS_Store
+Thumbs.db

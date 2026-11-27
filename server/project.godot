@@ -1,0 +1,18 @@
+; Engine configuration file.
+; SA Online Mobile - server phong choi (Muc 2: khung server boot duoc)
+; Dong bo online that la Muc 8, muc nay chi khoi dong va in log.
+
+config_version=5
+
+[application]
+
+config/name="SA Online Mobile Server"
+config/description="Server phong choi - khung Muc 2, chua dong bo online."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
